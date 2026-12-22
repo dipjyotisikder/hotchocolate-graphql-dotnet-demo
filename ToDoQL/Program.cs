@@ -40,6 +40,14 @@ namespace ToDoQL
 
             WebApplication app = builder.Build();
 
+            // Create the SQLite database and apply migrations on start, so a fresh clone runs with no extra step.
+            using (var scope = app.Services.CreateScope())
+            {
+                scope.ServiceProvider.GetRequiredService<IDbContextFactory<AppDbContext>>()
+                    .CreateDbContext()
+                    .Database.Migrate();
+            }
+
             // Configure the HTTP request pipeline.
             if (!app.Environment.IsDevelopment())
             {
