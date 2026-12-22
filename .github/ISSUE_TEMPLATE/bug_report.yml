@@ -1,0 +1,34 @@
+name: Bug report
+description: Something doesn't build, start or behave as the README says.
+labels: [bug]
+body:
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened
+      description: What did you do, what did you expect, and what happened instead?
+    validations:
+      required: true
+  - type: dropdown
+    id: how
+    attributes:
+      label: How you ran it
+      options:
+        - dotnet run
+        - Visual Studio or Rider
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: setup
+    attributes:
+      label: Setup
+      description: Your OS, the .NET version, and the version of this project.
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs or stack trace
+      description: Remove keys, tokens and other secrets first.
+      render: text
