@@ -9,11 +9,11 @@ Thanks for helping. Issues and pull requests are welcome.
 
 ## Making a change
 
-1. Fork the repository and create a branch from `master`.
+1. Fork the repository and create a branch from `main`.
 2. Build with `dotnet build ToDoQL.sln -c Release` and fix any warnings you introduce.
 3. Keep the change focused on one topic, and update the README if behavior changes.
 4. Add a line to [CHANGELOG.md](CHANGELOG.md) under **Unreleased**.
-5. Open a pull request against `master` and fill in the checklist.
+5. Open a pull request against `main` and fill in the checklist.
 
 ## Security
 
